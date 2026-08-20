@@ -13,9 +13,10 @@ Este es mi espacio personal de trabajo con Claude. Lo uso principalmente para:
 
 ## Sobre mí
 
-- Nombre: (agregar)
+- Nombre: Juan Carlos
 - Zona horaria / idioma: Español
-- Contexto adicional: (agregar cualquier cosa que quieras que siempre recuerde: tu trabajo, tus proyectos actuales, tus preferencias)
+- Formación: Administrador (título), aunque no ha ejercido ni trabajado en esa área.
+- Contexto adicional: (seguir agregando aquí cosas que quieras que siempre recuerde: en qué trabajas actualmente, tus proyectos, tus preferencias)
 
 ## Estructura del repo
 
