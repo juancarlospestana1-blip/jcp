@@ -16,7 +16,11 @@ Este es mi espacio personal de trabajo con Claude. Lo uso principalmente para:
 - Nombre: Juan Carlos
 - Zona horaria / idioma: Español
 - Formación: Administrador (título), aunque no ha ejercido ni trabajado en esa área.
-- Contexto adicional: (seguir agregando aquí cosas que quieras que siempre recuerde: en qué trabajas actualmente, tus proyectos, tus preferencias)
+- Trabajo actual: reparto de paquetería en la zona de Oleiros, España.
+- Negocio familiar: lleva las ventas y el funcionamiento de mafabre.com.
+- Interés en emprender: le gusta el comercio online. Está pensando en vender algo aprovechando su ruta de reparto (entrega fácil y rápida), pero aún no tiene la idea definida.
+- Intereses: bolsa y crypto (ha perdido dinero ahí y busca un negocio con ingreso constante para recuperarse), tecnología. Se describe como metódico.
+- Contexto adicional: (seguir agregando aquí cosas nuevas que quieras que siempre recuerde)
 
 ## Estructura del repo
 
